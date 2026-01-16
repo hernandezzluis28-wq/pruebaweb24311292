@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fan Page Free Fire</title>
+    <style>
+        /* --- ESTILOS CSS --- */
+        body {
+            background-color: #121212; /* Fondo oscuro */
+            color: white;
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #ffcc00; /* Amarillo Free Fire */
+            font-size: 3rem;
+            text-transform: uppercase;
+            text-shadow: 2px 2px 5px #ff4500;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #cccccc;
+            margin-bottom: 30px;
+        }
+
+        /* Contenedor del Video */
+        .video-container {
+            margin: 20px auto;
+            max-width: 800px;
+            border: 3px solid #ffcc00;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 0 20px rgba(255, 204, 0, 0.3);
+        }
+
+        iframe {
+            width: 100%;
+            height: 450px;
+            border: none;
+        }
+
+        /* Galería de Imágenes */
+        .gallery {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .card {
+            background-color: #1e1e1e;
+            padding: 10px;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: scale(1.05); /* Zoom al pasar el mouse */
+            background-color: #2a2a2a;
+        }
+
+        .card img {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 5px;
+            border: 2px solid #ff4500;
+        }
+
+        /* Botón Interactivo */
+        #booyahBtn {
+            margin-top: 40px;
+            padding: 15px 40px;
+            font-size: 1.5rem;
+            background-color: #ff4500;
+            color: white;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: bold;
+            box-shadow: 0 5px 15px rgba(255, 69, 0, 0.4);
+            transition: background 0.3s;
+        }
+
+        #booyahBtn:hover {
+            background-color: #ffcc00;
+            color: black;
+        }
+
+        #status-msg {
+            margin-top: 15px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #ffcc00;
+            height: 30px; /* Para evitar saltos cuando aparece texto */
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Free Fire</h1>
+        <p class="subtitle">Si Free Fire tiene 1 jugador yo soy ese jugador</p>
+    </header>
+
+    <section class="video-container">
+        <iframe width="700" height="400" src="https://www.youtube.com/embed/Xn2F4C9JKnM" title="RAP DE FREE FIRE (Video Oficial) - CRACKS" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </section>
+
+    <button id="booyahBtn" onclick="hacerBooyah()">Ez Win</button>
+    <div id="status-msg"></div>
+
+    <section class="gallery">
+        <div class="card">
+            <img src="free1.png" alt="1">
+            <p>Kelly "La Veloz"</p>
+        </div>
+        <div class="card">
+            <img src="free2.png" alt="2">
+            <p>Alok DJ</p>
+        </div>
+        <div class="card">
+            <img src="free3.png" alt="3">
+            <p>Mapa Bermuda</p>
+        </div>
+    </section>
+
+    <script>
+        function hacerBooyah() {
+            // 1. Obtener el elemento del mensaje
+            const mensaje = document.getElementById('status-msg');
+            const boton = document.getElementById('booyahBtn');
+            const cuerpo = document.body;
+
+            // 2. Mostrar el mensaje
+            mensaje.innerText = "¡GANASTE LA PARTIDA! 🏆";
+
+            // 3. Cambiar el color del botón temporalmente
+            boton.style.backgroundColor = "#28a745"; // Verde victoria
+            boton.innerText = "¡VICTORIA!";
+
+            // 4. Efecto flash en el fondo
+            cuerpo.style.backgroundColor = "#222"; 
+            setTimeout(() => {
+                cuerpo.style.backgroundColor = "#121212"; // Vuelve al color original
+            }, 200);
+        }
+    </script>
+
+</body>
+</html>
